@@ -48,6 +48,13 @@
 
 </div>
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Samsung_Clock/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Samsung_Clock/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Samsung_Clock/"><img src="https://hits.sh/github.com/smartworldarafath/Samsung_Clock.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Samsung_Clock/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Samsung_Clock?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## Overview
 
 **Samsung Clock** is ported from **Samsung One UI 9** (`v12.5.60.27`) and optimized to run cleanly across **all non-Samsung Android devices** on **Android 12 through Android 16+** without requiring root access.
